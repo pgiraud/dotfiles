@@ -1,0 +1,1 @@
+/home/pierre/.dotfiles/.vim/ftplugin/typescript.vim
